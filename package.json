@@ -1,0 +1,17 @@
+{
+  "name": "agy-powertools-mods-voice-history",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Real-time Live Voice Mode subtitle history panel companion plugin for Antigravity 2.0.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "install:plugin": "node scripts/install.mjs",
+    "uninstall:plugin": "node scripts/uninstall.mjs",
+    "dev:sidecar": "node sidecars/voice-history/main.mjs"
+  }
+}

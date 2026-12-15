@@ -1,0 +1,18 @@
+# Local planning / internal notes
+任务书.md
+
+# Dependencies & logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

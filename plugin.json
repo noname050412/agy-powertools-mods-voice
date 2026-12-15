@@ -1,0 +1,8 @@
+{
+  "name": "agy-powertools-mods-voice-history",
+  "displayName": "Live Voice History",
+  "version": "1.0.0",
+  "author": "whr",
+  "description": "Captures and preserves Antigravity Live Voice Mode subtitles in a scrollable, searchable, and Markdown-exportable floating history panel.",
+  "logo": "assets/logo.svg"
+}
